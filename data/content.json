@@ -1,0 +1,144 @@
+{
+  "business": {
+    "name": "Nyelphie Pet Supplies",
+    "tagline": "Good food. Better walks.",
+    "shortName": "Nyelphie",
+    "founded": "2021",
+    "email": "hello@nyelphie.ph",
+    "phone": "+63 917 555 0186",
+    "phoneHref": "+639175550186",
+    "address": "27 Maginhawa Street, Sikatuna Village, Quezon City",
+    "addressNote": "Demo address — blue awning, two doors from the corner bakery",
+    "serviceArea": "Quezon City · Pasig · Marikina · San Juan · Mandaluyong",
+    "instagram": "https://instagram.com/nyelphie.pets",
+    "facebook": "https://facebook.com/nyelphie.pets",
+    "tiktok": "https://tiktok.com/@nyelphie.pets",
+    "hours": [
+      { "day": "Monday", "open": null, "close": null, "note": "Closed — deep clean and restock" },
+      { "day": "Tuesday – Friday", "open": "10:00 AM", "close": "7:00 PM", "note": "Grooming until 6:00 PM" },
+      { "day": "Saturday", "open": "9:00 AM", "close": "7:00 PM", "note": "Busiest day — come early" },
+      { "day": "Sunday", "open": "9:00 AM", "close": "5:00 PM", "note": "Pickup and delivery until 4:00 PM" }
+    ],
+    "pickupSlots": ["10:00 AM", "11:00 AM", "12:00 PM", "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM", "6:00 PM"],
+    "deliveryFee": 99,
+    "freeDeliveryOver": 1500
+  },
+  "promos": [
+    {
+      "eyebrow": "By appointment · Tue–Sun",
+      "title": "The Fresh Coat groom",
+      "copy": "Bath, blow-dry, nail trim, ear clean and a brush-out — gentle handling, no cages, and a photo update before pickup. Small dogs and cats welcome.",
+      "price": "From ₱650",
+      "cta": "Book a groom",
+      "href": "/services#grooming",
+      "image": "grooming"
+    },
+    {
+      "eyebrow": "Free with any food purchase",
+      "title": "A food plan that fits",
+      "copy": "Tell us your pet's age, weight and quirks. We'll work out portions, a transition schedule and a budget that doesn't assume a show dog.",
+      "price": "Free",
+      "cta": "Ask for a plan",
+      "href": "/services#nutrition",
+      "image": "service-nutrition"
+    }
+  ],
+  "values": [
+    {
+      "title": "Food we would feed our own",
+      "copy": "Every formula on the shelf has an ingredient panel we can explain out loud. If we would not put it in Nyelphie's bowl, it does not go on the shelf."
+    },
+    {
+      "title": "Small shop, real advice",
+      "copy": "No warehouse aisles and no guessing. We stock fewer things, know each one, and will happily tell you when the cheaper bag is the better buy."
+    },
+    {
+      "title": "A shop that knows your pet",
+      "copy": "We keep notes on allergies, favourite treats and the cat who only eats pâté. Come back in a year and we will still remember the face."
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2021",
+      "title": "A folding table in Maginhawa",
+      "copy": "Nikki starts selling three kinds of dog food and homemade liver treats at the weekend market, mostly to friends and the neighborhood strays' unofficial sponsors."
+    },
+    {
+      "year": "2023",
+      "title": "The blue awning",
+      "copy": "Enough regulars to sign a lease. The shop opens on Maginhawa with 40 products, one fridge and a water bowl by the door that has never been empty since."
+    },
+    {
+      "year": "2024",
+      "title": "Grooming, quietly",
+      "copy": "A back room becomes a grooming nook. No cages, one pet at a time, and a policy of stopping if a dog is having a bad day."
+    },
+    {
+      "year": "2026",
+      "title": "Same shop, bigger pantry",
+      "copy": "A curated pantry of local and imported food, a small subscription run, and over 600 pets who have a file with their name on it."
+    }
+  ],
+  "team": [
+    {
+      "name": "Nikki Velasco",
+      "role": "Founder & Shop Lead",
+      "initials": "NV",
+      "bio": "Named the shop after her childhood dog, a scrappy aspin who answered to Nyelphie. Knows the food aisle by heart and every regular by their pet's name."
+    },
+    {
+      "name": "Marco Dizon",
+      "role": "Pet Nutrition Advisor",
+      "initials": "MD",
+      "bio": "Certified in companion animal nutrition. Will read the back of a bag with you, then draw a feeding plan on the counter receipt."
+    },
+    {
+      "name": "Bea Santiago",
+      "role": "Head Groomer",
+      "initials": "BS",
+      "bio": "Ten years of handling anxious rescues and dramatic show cats. Believes a good groom starts with sitting on the floor for five minutes."
+    },
+    {
+      "name": "Tito Ramon",
+      "role": "Deliveries & Repairs",
+      "initials": "TR",
+      "bio": "Drives the blue van, assembles every bed and carrier, and is the person who remembers your gate code without being told."
+    }
+  ],
+  "services": [
+    {
+      "id": "grooming",
+      "name": "Grooming",
+      "price": "From ₱650",
+      "duration": "60–120 min",
+      "copy": "One pet at a time, no cages. A full groom includes a bath with oatmeal shampoo, blow-dry, nail trim, ear clean and brush-out. Cats and anxious dogs welcome — we go at their pace.",
+      "includes": ["Bath and blow-dry", "Nail trim and ear clean", "Brush-out and tidy", "Photo update before pickup"]
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition consult",
+      "price": "Free with any food purchase",
+      "duration": "20–30 min",
+      "copy": "Bring your pet's age, weight and current food. We'll work out portions, a two-week transition schedule, and a sensible budget — including when the store-brand bag is genuinely fine.",
+      "includes": ["Portion and feeding plan", "Transition schedule", "Allergy and sensitivity review", "Printed plan to take home"]
+    },
+    {
+      "id": "delivery",
+      "name": "Local delivery & setup",
+      "price": "₱99 · free over ₱1,500",
+      "duration": "Same or next day",
+      "copy": "Food, litter and heavy bags brought to your door across Quezon City and nearby cities. We assemble beds, carriers and gates on request — no extra charge for a screwdriver.",
+      "includes": ["Same or next-day slots", "Doorstep or lobby drop-off", "Bed and carrier assembly", "Heavy bag carry-in"]
+    }
+  ],
+  "gallery": [
+    { "image": "hero", "caption": "A very good regular, mid-walk", "category": "Pets" },
+    { "image": "about", "caption": "The shop's unofficial taste tester", "category": "Pets" },
+    { "image": "grooming", "caption": "Fresh Coat Friday", "category": "Grooming" },
+    { "image": "gallery-cat", "caption": "Waiting for the food aisle", "category": "Pets" },
+    { "image": "service-nutrition", "caption": "Dinner, according to plan", "category": "Essentials" },
+    { "image": "gallery-cat-nap", "caption": "Post-lunch supervision", "category": "Pets" },
+    { "image": "gallery-beagle", "caption": "Here for the liver treats", "category": "Pets" },
+    { "image": "gallery-ginger", "caption": "Quality control, aisle four", "category": "Pets" }
+  ]
+}

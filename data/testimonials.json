@@ -1,0 +1,50 @@
+[
+  {
+    "id": "t1",
+    "name": "Camille R.",
+    "role": "Dog parent, Sikatuna",
+    "rating": 5,
+    "quote": "They talked me out of the expensive bag and into one that actually suited my senior aspin. Three months later his coat is better and I am spending less. That is the whole review.",
+    "fav": "Farmhouse Chicken Adult Dog Food"
+  },
+  {
+    "id": "t2",
+    "name": "Jio M.",
+    "role": "Cat parent, Pasig",
+    "rating": 5,
+    "quote": "My cat is a nightmare at the vet and somehow fine here. Bea sat on the floor with him for ten minutes before the bath even started. No cages, no drama, and he came home smelling like oatmeal.",
+    "fav": "Fresh Coat groom"
+  },
+  {
+    "id": "t3",
+    "name": "Andrea & Poch",
+    "role": "Puppy parents, Marikina",
+    "rating": 5,
+    "quote": "We walked in with a new puppy and zero idea what we were doing. Marco drew a feeding chart on the back of the receipt and told us to come back if the poops changed. We did. Twice.",
+    "fav": "Puppy Start Chicken & Rice"
+  },
+  {
+    "id": "t4",
+    "name": "Luis T.",
+    "role": "Dog parent, San Juan",
+    "rating": 4,
+    "quote": "The Cloud bed survived a wash and a very determined chewer, which is more than I can say for the last three. Delivery took until the next day, but Ramon carried it up two flights and assembled it.",
+    "fav": "Cloud Donut Bed"
+  },
+  {
+    "id": "t5",
+    "name": "Mara D.",
+    "role": "Cat parent, Mandaluyong",
+    "rating": 5,
+    "quote": "I asked for a litter that would not track everywhere. They gave me one honest recommendation instead of four upsells. The hallway is still not perfect, but it is my cat's fault, not theirs.",
+    "fav": "Plant-Based Clumping Litter"
+  },
+  {
+    "id": "t6",
+    "name": "Nico F.",
+    "role": "Dog parent, Diliman",
+    "rating": 5,
+    "quote": "The liver treats broke my dog's brain in the best way. Recall went from 'eventually' to 'immediately' in about a week. I have bought four pouches and I am not sorry.",
+    "fav": "Freeze-Dried Beef Liver Treats"
+  }
+]

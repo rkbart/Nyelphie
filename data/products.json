@@ -1,0 +1,299 @@
+[
+  {
+    "id": "p-chicken-dog-food",
+    "slug": "farmhouse-chicken-adult-dog-food",
+    "name": "Farmhouse Chicken Adult Dog Food",
+    "category": "Dog Food",
+    "price": 1250,
+    "unit": "2 kg bag",
+    "art": "dog-food",
+    "short": "Everyday kibble with real chicken first, made for adult dogs who think dinner is the main event.",
+    "description": "A complete adult formula built around deboned chicken and brown rice, with omega oils for coat and joints. Small, medium and large kibble sizes, and a portion chart we are happy to work through with you at the counter. Locally packed, so the bag you buy has not spent three months in a container.",
+    "details": ["Deboned chicken (28%)", "Brown rice", "Sweet potato", "Chicken fat", "Salmon oil", "Vitamins & minerals"],
+    "notes": ["Complete food for adult dogs", "No artificial colours", "Transition over 7 days", "Made in the Philippines"],
+    "tags": ["Bestseller"],
+    "featured": true,
+    "available": true,
+    "variants": [
+      { "label": "2 kg bag", "price": 1250 },
+      { "label": "5 kg bag", "price": 2690 }
+    ]
+  },
+  {
+    "id": "p-puppy-food",
+    "slug": "puppy-start-chicken-rice",
+    "name": "Puppy Start Chicken & Rice",
+    "category": "Dog Food",
+    "price": 890,
+    "unit": "1.5 kg bag",
+    "art": "puppy-food",
+    "short": "Small, easy kibble for puppies from 6 weeks, with the calcium and calories a growing dog actually needs.",
+    "description": "A gentle puppy formula for the messy, bitey, growing months. Small kibble that is easy for little mouths, plus DHA and a calcium-to-phosphorus ratio checked for large-breed growth. Soak it for very young puppies, or feed it dry from around eight weeks.",
+    "details": ["Chicken meal (30%)", "Rice", "Egg", "Fish oil (DHA)", "Calcium & phosphorus", "Prebiotics"],
+    "notes": ["For puppies 6 weeks to 12 months", "Small kibble size", "Soak for very young puppies", "Vet-formulated"],
+    "tags": ["New"],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "1.5 kg bag", "price": 890 },
+      { "label": "3 kg bag", "price": 1590 }
+    ]
+  },
+  {
+    "id": "p-salmon-cat-food",
+    "slug": "salmon-pate-cat-food",
+    "name": "Salmon Pâté Cat Food",
+    "category": "Cat Food",
+    "price": 95,
+    "unit": "85 g can",
+    "art": "cat-food",
+    "short": "Smooth salmon pâté with no gravy fillers — the can our fussiest regulars approve.",
+    "description": "A simple pâté of salmon, chicken liver and broth, blended smooth for cats who prefer texture over chunks. High moisture, no added sugar, and a smell that gets even the under-the-bed cat to the kitchen. Feed alone or mix into dry food.",
+    "details": ["Salmon (45%)", "Chicken liver", "Chicken broth", "Taurine", "Sunflower oil"],
+    "notes": ["Complete wet food for adult cats", "Grain-free", "High moisture", "Single-serve can"],
+    "tags": ["Bestseller", "Grain-free"],
+    "featured": true,
+    "available": true,
+    "variants": [
+      { "label": "Single can", "price": 95 },
+      { "label": "12-pack", "price": 1020 }
+    ]
+  },
+  {
+    "id": "p-cat-kibble",
+    "slug": "salmon-sweet-potato-cat-kibble",
+    "name": "Salmon & Sweet Potato Cat Kibble",
+    "category": "Cat Food",
+    "price": 1450,
+    "unit": "1.8 kg bag",
+    "art": "cat-kibble",
+    "short": "Grain-free dry food with salmon first and a kibble shape that slows down the inhalers.",
+    "description": "A grain-free adult cat formula with salmon meal, sweet potato and a moderate fat level for indoor cats. The slightly larger kibble encourages chewing, which helps with the cats who treat dinner like a competitive sport. Added taurine for heart and eye health.",
+    "details": ["Salmon meal (32%)", "Sweet potato", "Peas", "Chicken fat", "Taurine", "Omega 3 & 6"],
+    "notes": ["Complete dry food for adult cats", "Grain-free", "Indoor cat formula", "Resealable bag"],
+    "tags": ["Grain-free"],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "1.8 kg bag", "price": 1450 },
+      { "label": "3.5 kg bag", "price": 2590 }
+    ]
+  },
+  {
+    "id": "p-liver-treats",
+    "slug": "freeze-dried-beef-liver-treats",
+    "name": "Freeze-Dried Beef Liver Treats",
+    "category": "Treats",
+    "price": 320,
+    "unit": "70 g pouch",
+    "art": "dog-treats",
+    "short": "One ingredient. Strong smell. Extremely effective at recall training.",
+    "description": "Single-ingredient beef liver, freeze-dried into light, crumbly cubes. Dogs lose their minds for these, which makes them a good high-value reward for recall or nail trims. Break them smaller for small dogs and puppies.",
+    "details": ["Beef liver (100%)"],
+    "notes": ["Single-ingredient treat", "Use as a training reward", "Not a complete meal", "Reseal after opening"],
+    "tags": ["Trainer favourite"],
+    "featured": true,
+    "available": true,
+    "variants": [
+      { "label": "70 g pouch", "price": 320 },
+      { "label": "140 g pouch", "price": 560 }
+    ]
+  },
+  {
+    "id": "p-training-bites",
+    "slug": "peanut-butter-training-bites",
+    "name": "Peanut Butter Training Bites",
+    "category": "Treats",
+    "price": 260,
+    "unit": "150 g box",
+    "art": "training-bites",
+    "short": "Soft, pea-sized squares that are easy to break and impossible to ignore.",
+    "description": "A soft baked bite with peanut butter and oats, cut small enough to reward quickly without filling a dog up. Good for puppy classes and scent games. Made without xylitol, which matters more than most labels admit.",
+    "details": ["Oats", "Peanut butter", "Egg", "Coconut oil", "Cinnamon"],
+    "notes": ["Xylitol-free", "Soft texture for senior dogs", "Small 1 cm squares", "Made in Quezon City"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "150 g box", "price": 260 }
+    ]
+  },
+  {
+    "id": "p-dental-chews",
+    "slug": "dental-chew-sticks",
+    "name": "Dental Chew Sticks",
+    "category": "Treats",
+    "price": 280,
+    "unit": "7 sticks",
+    "art": "dental-chews",
+    "short": "A daily chew with a ridged edge that gets where the toothbrush does not.",
+    "description": "A firm, digestible chew stick for daily teeth cleaning between proper brushings. The ridges scrub the sides of the teeth while the dog thinks it is getting away with something. Size guidance on the box; supervise every chew.",
+    "details": ["Tapioca starch", "Glycerin", "Chicken powder", "Sodium hexametaphosphate", "Peppermint"],
+    "notes": ["For dogs over 6 months", "One stick per day", "Supervise while chewing", "Not a toothbrush replacement"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "7 sticks (small)", "price": 280 },
+      { "label": "14 sticks (medium)", "price": 520 }
+    ]
+  },
+  {
+    "id": "p-rope-toy",
+    "slug": "cotton-rope-tug",
+    "name": "Cotton Rope Tug",
+    "category": "Toys",
+    "price": 340,
+    "unit": "one size",
+    "art": "rope-toy",
+    "short": "Braided cotton with a rubber handle — for tug, fetch, and the occasional victory lap.",
+    "description": "A proper tug toy: tightly braided natural cotton with a rubber grip that saves your hands. The cotton flosses teeth as it is chewed, and it survives the washing machine. Not indestructible, but honest about it.",
+    "details": ["Natural cotton", "Natural rubber handle"],
+    "notes": ["Machine washable", "Not for aggressive chewers", "Replace when frayed", "Supervise play"],
+    "tags": ["Staff pick"],
+    "featured": true,
+    "available": true,
+    "variants": [
+      { "label": "Medium", "price": 340 },
+      { "label": "Large", "price": 420 }
+    ]
+  },
+  {
+    "id": "p-cat-wand",
+    "slug": "feather-wand-cat-toy",
+    "name": "Feather Wand",
+    "category": "Toys",
+    "price": 220,
+    "unit": "one wand + 2 refills",
+    "art": "cat-wand",
+    "short": "A wooden handle, a long cord and two feather refills. Ten minutes of cardio for a cat.",
+    "description": "A simple wand with a light wooden handle and a long, replaceable cord. The feathers flutter enough to trigger the hunt instinct without the toy falling apart on day two. Comes with two refills and a small bell you can remove if your cat is above such things.",
+    "details": ["Beech wood handle", "Cotton cord", "Natural feathers", "Bell"],
+    "notes": ["Two feather refills included", "Put away after play", "Replace feathers when damaged", "Supervise play"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "One wand", "price": 220 }
+    ]
+  },
+  {
+    "id": "p-leash",
+    "slug": "reflective-everyday-leash",
+    "name": "Reflective Everyday Leash",
+    "category": "Walk",
+    "price": 650,
+    "unit": "1.8 m",
+    "art": "leash",
+    "short": "Coral nylon with a reflective stitch and a brass clip that does not rattle.",
+    "description": "A lightweight everyday leash with a reflective thread woven into the edge for early or late walks. The brass swivel clip is quiet and easy to use one-handed, and the padded loop does not dig in when a cat stops dead in the middle of the road. Also available in 3 metres for long-line training.",
+    "details": ["Nylon webbing", "Brass swivel clip", "Reflective thread", "Padded handle"],
+    "notes": ["Wipe clean", "Not a tie-out", "Check the clip regularly", "3 m long-line available"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "1.8 m", "price": 650 },
+      { "label": "3 m training lead", "price": 780 }
+    ]
+  },
+  {
+    "id": "p-donut-bed",
+    "slug": "cloud-donut-pet-bed",
+    "name": "Cloud Donut Bed",
+    "category": "Home & Care",
+    "price": 2450,
+    "unit": "medium",
+    "art": "pet-bed",
+    "short": "A deep, soft bolsters bed that cats and small dogs disappear into.",
+    "description": "A round boucle bed with a raised edge for the pets who sleep curled into a croissant. The cover unzips and goes in the washing machine, and the filling keeps its shape after a wash — the usual failure point of beds at this price. Medium suits cats and dogs up to about 10 kg.",
+    "details": ["Boucle fabric", "Recycled fibre fill", "Non-slip base", "Removable cover"],
+    "notes": ["Machine washable cover", "Medium: up to 10 kg", "Large: up to 22 kg", "Air dry fully"],
+    "tags": ["Bestseller"],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "Medium (60 cm)", "price": 2450 },
+      { "label": "Large (80 cm)", "price": 3290 }
+    ]
+  },
+  {
+    "id": "p-slow-bowl",
+    "slug": "slow-feed-ceramic-bowl",
+    "name": "Slow-Feed Ceramic Bowl",
+    "category": "Home & Care",
+    "price": 590,
+    "unit": "one bowl",
+    "art": "slow-bowl",
+    "short": "A maze of ridges that turns dinner into a five-minute puzzle instead of a ten-second inhale.",
+    "description": "Heavy stoneware with a spiral ridge pattern that slows fast eaters and reduces the gulping that leads to hiccups and bloat. The base has a silicone ring so it stays put on tile. Dishwasher safe; heavy enough that a determined beagle cannot flip it.",
+    "details": ["Glazed stoneware", "Silicone base ring", "Spiral ridge insert"],
+    "notes": ["Dishwasher safe", "Holds about 3 cups", "Not for climbing", "Check for chips"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "Sage green", "price": 590 },
+      { "label": "Cream", "price": 590 }
+    ]
+  },
+  {
+    "id": "p-shampoo",
+    "slug": "oatmeal-aloe-pet-shampoo",
+    "name": "Oatmeal & Aloe Pet Shampoo",
+    "category": "Home & Care",
+    "price": 480,
+    "unit": "500 mL",
+    "art": "shampoo",
+    "short": "A gentle, low-lather wash for itchy skin and dogs who hate bath time slightly less than usual.",
+    "description": "Colloidal oatmeal and aloe in a mild, soap-free base that rinses clean and does not strip the coat. Fragrance is kept low on purpose, because a dog's nose is not impressed by lavender. Safe for cats over 12 weeks, and for puppies.",
+    "details": ["Colloidal oatmeal", "Aloe vera", "Coconut-derived cleansers", "Glycerin", "Vitamin E"],
+    "notes": ["Soap-free", "Safe for cats over 12 weeks", "Low fragrance", "Rinse thoroughly"],
+    "tags": [],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "500 mL", "price": 480 },
+      { "label": "1 L refill", "price": 820 }
+    ]
+  },
+  {
+    "id": "p-litter",
+    "slug": "plant-based-clumping-litter",
+    "name": "Plant-Based Clumping Litter",
+    "category": "Home & Care",
+    "price": 540,
+    "unit": "10 L bag",
+    "art": "litter",
+    "short": "Cassava and corn litter that clumps hard, tracks less, and does not smell like a chemical factory.",
+    "description": "A plant-based clumping litter that forms firm scoops and controls odour without synthetic perfume. Lighter than clay, so the bag is easier to carry home, and it is flushable in small amounts where local rules allow. Dust levels are low enough for asthmatic cats.",
+    "details": ["Cassava starch", "Corn fibre", "Guar gum", "Natural odour control"],
+    "notes": ["Clumps hard", "Low dust", "Flush small amounts only", "Keep bag sealed"],
+    "tags": ["Low dust"],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "10 L bag", "price": 540 },
+      { "label": "20 L bag", "price": 980 }
+    ]
+  },
+  {
+    "id": "p-carrier",
+    "slug": "rattan-weekender-carrier",
+    "name": "Rattan Weekender Carrier",
+    "category": "Walk",
+    "price": 1890,
+    "unit": "one carrier",
+    "art": "carrier",
+    "short": "A woven carrier that looks like furniture and has a washable cushion inside.",
+    "description": "A sturdy woven carrier for cats and small dogs up to 7 kg, with a soft washable cushion, a top handle and a side opening that makes vet visits less of a wrestling match. It is not airline-approved, but it is far nicer to look at in the living room.",
+    "details": ["Woven rattan", "Cotton canvas lining", "Washable cushion", "Wooden base board"],
+    "notes": ["Up to 7 kg", "Not airline approved", "Wipe frame clean", "Ventilated sides"],
+    "tags": ["Staff pick"],
+    "featured": false,
+    "available": true,
+    "variants": [
+      { "label": "Natural", "price": 1890 }
+    ]
+  }
+]
