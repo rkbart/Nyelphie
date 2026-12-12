@@ -12,6 +12,26 @@ const C = {
   amber: "#C98A3E",
   ink: "#24352C",
   line: "#D8C6A8",
+  sun: "#F2C14E",
+};
+
+// Background tint per product, so neighbouring cards in a grid don't read as copies.
+const tint: Record<string, string> = {
+  "dog-food": "#F1E8D9",
+  "puppy-food": "#F6EBCB",
+  "cat-food": "#E6EEE5",
+  "cat-kibble": "#F4E1D9",
+  "dog-treats": "#ECE4F0",
+  "training-bites": "#F1E8D9",
+  "dental-chews": "#E3ECEE",
+  "rope-toy": "#F6EBCB",
+  "cat-wand": "#E6EEE5",
+  leash: "#F4E1D9",
+  "pet-bed": "#ECE4F0",
+  "slow-bowl": "#F1E8D9",
+  shampoo: "#E3ECEE",
+  litter: "#E6EEE5",
+  carrier: "#F6EBCB",
 };
 
 function Bag({
@@ -250,7 +270,7 @@ function Carrier() {
 
 const art: Record<string, () => React.ReactNode> = {
   "dog-food": () => <Bag />,
-  "puppy-food": () => <Bag body={C.cream} label={C.coralSoft} label2={C.cream} />,
+  "puppy-food": () => <Bag body={C.sun} label={C.cream} label2={C.coralSoft} />,
   "cat-food": () => (
     <g>
       <Can color={C.coralSoft} />
@@ -259,10 +279,10 @@ const art: Record<string, () => React.ReactNode> = {
       </g>
     </g>
   ),
-  "cat-kibble": () => <Bag body={C.cream} label={C.coralSoft} label2={C.cream} />,
+  "cat-kibble": () => <Bag body={C.sageDark} label={C.coralSoft} label2={C.cream} />,
   "dog-treats": () => <Pouch />,
   "training-bites": () => <Box />,
-  "dental-chews": () => <Pouch label={C.coralSoft} />,
+  "dental-chews": () => <Pouch body={C.sage} label={C.cream} zipper={C.sageDark} />,
   "rope-toy": () => <RopeToy />,
   "cat-wand": () => <Wand />,
   leash: () => <Leash />,
@@ -288,7 +308,7 @@ export function ProductArt({
       className={className}
       {...props}
     >
-      <rect width="400" height="400" fill="#F1E8D9" />
+      <rect width="400" height="400" fill={tint[key] ?? tint["dog-food"]} />
       <circle cx="316" cy="88" r="64" fill={C.sage} fillOpacity=".18" />
       <circle cx="84" cy="322" r="52" fill={C.coral} fillOpacity=".1" />
       <ellipse cx="200" cy="330" rx="116" ry="18" fill={C.pine} fillOpacity=".08" />

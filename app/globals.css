@@ -162,6 +162,7 @@
   .scroll-row {
     overflow-x: auto;
     scroll-snap-type: x proximity;
+    scroll-padding-inline: 1.25rem;
     scrollbar-width: none;
   }
   .scroll-row > * {

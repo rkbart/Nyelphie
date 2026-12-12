@@ -41,13 +41,13 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
   return (
     <>
       <div className="container-x pt-6">
-        <nav aria-label="Breadcrumb" className="text-[0.7rem] text-cocoa/60">
+        <nav aria-label="Breadcrumb" className="text-sm text-cocoa/70">
           <ol className="flex flex-wrap items-center gap-2">
-            <li><Link href="/" className="hover:text-leaf">Home</Link></li>
+            <li><Link href="/" className="inline-block py-1 hover:text-leaf">Home</Link></li>
             <li aria-hidden="true">/</li>
-            <li><Link href="/shop" className="hover:text-leaf">Shop</Link></li>
+            <li><Link href="/shop" className="inline-block py-1 hover:text-leaf">Shop</Link></li>
             <li aria-hidden="true">/</li>
-            <li><Link href={`/shop?category=${encodeURIComponent(product.category)}`} className="hover:text-leaf">{product.category}</Link></li>
+            <li><Link href={`/shop?category=${encodeURIComponent(product.category)}`} className="inline-block py-1 hover:text-leaf">{product.category}</Link></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" className="text-cocoa">{product.name}</li>
           </ol>

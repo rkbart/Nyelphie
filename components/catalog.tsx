@@ -49,21 +49,21 @@ export function Catalog({
   return (
     <div className="container-x pb-24">
       <div className="flex flex-col gap-5 border-y border-line py-5 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by category">
+        <div className="scroll-row -mx-5 flex items-center gap-2 px-5 md:-mx-8 md:px-8 lg:mx-0 lg:px-0" role="group" aria-label="Filter by category">
           {categories.map((item) => (
             <button
               key={item}
               type="button"
               onClick={() => setCategory(item)}
               aria-pressed={category === item}
-              className={`rounded-full border px-3.5 py-2 text-[0.75rem] font-medium transition-colors ${
+              className={`min-h-10 shrink-0 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
                 category === item
                   ? "border-pine bg-pine text-cream"
                   : "border-line bg-paper text-cocoa hover:border-cocoa"
               }`}
             >
               {item}
-              <span className={`ml-2 text-[0.62rem] ${category === item ? "text-cream/55" : "text-cocoa/45"}`}>
+              <span className={`ml-2 text-xs ${category === item ? "text-cream/65" : "text-cocoa/60"}`}>
                 {item === "All"
                   ? products.length
                   : products.filter((product) => product.category === item).length}
