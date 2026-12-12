@@ -37,7 +37,7 @@ export default function ServicesPage() {
             <h1 className="display-xl mt-4">
               Grooming, advice
               <br />
-              <span className="text-coral">and heavy lifting.</span>
+              and heavy lifting.
             </h1>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-cocoa lg:pb-3">
@@ -63,7 +63,7 @@ export default function ServicesPage() {
                 </span>
                 <h2 className="mt-5 font-display text-2xl">{service.name}</h2>
                 <p className="mt-2 text-sm leading-relaxed text-cocoa/85">{service.copy}</p>
-                <p className="mt-4 flex items-center gap-2 text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-leaf">
+                <p className="mt-4 flex items-center gap-2 text-[0.72rem] font-semibold text-leaf">
                   Jump to details <ArrowRight size={13} className="transition-transform group-hover:translate-x-0.5" />
                 </p>
               </a>
@@ -138,9 +138,8 @@ export default function ServicesPage() {
         <div className="container-x">
           <SectionHeading
             tone="light"
-            index="04"
             label="How it works"
-            title={<>Three steps, <span className="text-sun">no waiting room.</span></>}
+            title={<>Three steps, no waiting room.</>}
           />
           <div className="mt-12 grid gap-8 md:grid-cols-3">
             {steps.map((step, index) => (

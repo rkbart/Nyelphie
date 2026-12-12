@@ -59,7 +59,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           <div className="relative aspect-square overflow-hidden rounded-3xl bg-sand">
             <ProductArt art={product.art} name={product.name} className="h-full w-full" />
             {product.tags.length > 0 && (
-              <span className="absolute left-4 top-4 rounded-full bg-pine/90 px-3 py-1.5 text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-cream">
+              <span className="absolute left-4 top-4 rounded-full bg-pine/90 px-3 py-1.5 text-[0.6rem] font-semibold text-cream">
                 {product.tags[0]}
               </span>
             )}
@@ -78,12 +78,12 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
           <div className="mt-6 flex items-center gap-4 border-y border-line py-4">
             <p className="font-display text-3xl">
               {peso(product.variants[0]?.price ?? product.price)}
-              <span className="ml-1.5 font-sans text-[0.7rem] uppercase tracking-[0.1em] text-cocoa/60">
+              <span className="ml-1.5 font-sans text-[0.7rem] text-cocoa/60">
                 / {product.unit}
               </span>
             </p>
             <span
-              className={`ml-auto flex items-center gap-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.1em] ${
+              className={`ml-auto flex items-center gap-1.5 text-[0.68rem] font-semibold ${
                 product.available ? "text-leaf" : "text-cocoa/50"
               }`}
             >

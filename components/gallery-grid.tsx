@@ -93,7 +93,7 @@ export function GalleryGrid({ items }: { items: Item[] }) {
             </div>
             <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-pine/85 to-transparent px-4 pb-3 pt-10 text-cream">
               <span>
-                <span className="block text-[0.6rem] uppercase tracking-[0.14em] text-gold-soft">{item.category}</span>
+                <span className="block text-[0.6rem] text-gold-soft">{item.category}</span>
                 <span className="mt-1 block text-[0.8rem]">{item.caption}</span>
               </span>
               <ArrowRight size={16} className="shrink-0 -rotate-45" />
@@ -111,7 +111,7 @@ export function GalleryGrid({ items }: { items: Item[] }) {
           onClick={close}
         >
           <div className="flex items-center justify-between text-cream">
-            <p className="text-[0.7rem] uppercase tracking-[0.14em]">{current.category}</p>
+            <p className="text-[0.7rem]">{current.category}</p>
             <button
               type="button"
               onClick={close}
@@ -132,11 +132,11 @@ export function GalleryGrid({ items }: { items: Item[] }) {
             />
           </div>
           <div className="mt-4 flex items-center justify-between gap-4 text-cream" onClick={(event) => event.stopPropagation()}>
-            <button type="button" onClick={() => move(-1)} className="btn btn-coral">
+            <button type="button" onClick={() => move(-1)} className="btn btn-sun">
               ← Previous
             </button>
             <p className="text-center text-[0.8rem] text-cream/80">{current.caption}</p>
-            <button type="button" onClick={() => move(1)} className="btn btn-coral">
+            <button type="button" onClick={() => move(1)} className="btn btn-sun">
               Next →
             </button>
           </div>

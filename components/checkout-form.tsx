@@ -370,7 +370,7 @@ export function CheckoutForm() {
               <span>{deliveryFee === 0 ? "Free" : peso(deliveryFee)}</span>
             </div>
             <div className="flex items-baseline justify-between border-t border-line pt-3">
-              <span className="text-[0.75rem] font-semibold uppercase tracking-[0.08em]">Total</span>
+              <span className="text-[0.75rem] font-semibold">Total</span>
               <span className="font-display text-2xl">{peso(total)}</span>
             </div>
           </div>

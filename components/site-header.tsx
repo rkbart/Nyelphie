@@ -44,7 +44,7 @@ export function SiteHeader() {
       </a>
 
       <div className="bg-pine text-cream/85">
-        <div className="container-x flex h-9 items-center justify-between gap-4 text-[0.65rem] uppercase tracking-[0.14em]">
+        <div className="container-x flex h-9 items-center justify-between gap-4 text-[0.65rem]">
           <p className="flex items-center gap-2 truncate">
             <Paw size={13} className="text-sun" /> Free delivery over ₱1,500 · Quezon City
           </p>
@@ -119,18 +119,16 @@ export function SiteHeader() {
             </button>
           </div>
           <nav className="container-x flex flex-1 flex-col justify-center gap-1 py-8" aria-label="Mobile navigation">
-            {links.map((link, index) => (
+            {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className="flex items-baseline gap-4 border-b border-line/70 py-3.5"
               >
-                <span className="eyebrow text-[0.6rem] text-coral">0{index + 1}</span>
                 <span className="font-display text-3xl">{link.label}</span>
               </Link>
             ))}
             <Link href="/cart" className="flex items-baseline gap-4 border-b border-line/70 py-3.5">
-              <span className="eyebrow text-[0.6rem] text-coral">07</span>
               <span className="font-display text-3xl">
                 Your bag {ready && count > 0 ? `(${count})` : ""}
               </span>

@@ -1,12 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Paw } from "@/components/icons";
+import { Paw } from "@/components/icons";
+
+export const metadata: Metadata = { title: "Page not found", robots: { index: false } };
 
 export default function NotFound() {
   return (
     <section className="grain">
       <div className="container-x relative z-[2] flex min-h-[62vh] flex-col items-center justify-center py-20 text-center">
-        <Paw size={32} className="text-coral" />
-        <p className="eyebrow mt-4 text-leaf">404 · Nothing on this shelf</p>
+        <Paw size={32} className="text-leaf" />
+        <p className="eyebrow mt-4 text-leaf">Error 404: nothing on this shelf</p>
         <h1 className="display-lg mt-3 max-w-xl">
           This page wandered off.
         </h1>
@@ -15,7 +18,7 @@ export default function NotFound() {
           still open — start again from there.
         </p>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
-          <Link href="/shop" className="btn btn-primary">Back to the shop <ArrowRight size={15} /></Link>
+          <Link href="/shop" className="btn btn-primary">Back to the shop</Link>
           <Link href="/" className="btn btn-outline">Homepage</Link>
         </div>
       </div>

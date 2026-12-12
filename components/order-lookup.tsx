@@ -54,7 +54,7 @@ export function OrderLookup() {
             <input
               id="track-ref" name="reference" placeholder="NYL-XXXXX" required
               value={reference} onChange={(e) => setReference(e.target.value.toUpperCase())}
-              className="field uppercase" autoComplete="off"
+              className="field" autoComplete="off"
             />
           </div>
           <div>
@@ -120,7 +120,7 @@ export function OrderLookup() {
             ))}
           </ul>
           <div className="mt-4 flex items-baseline justify-between border-t border-line pt-3">
-            <span className="text-[0.75rem] font-semibold uppercase tracking-[0.06em]">Total</span>
+            <span className="text-[0.75rem] font-semibold">Total</span>
             <span className="font-display text-2xl">{peso(order.total)}</span>
           </div>
           <p className="mt-3 flex items-center gap-1.5 text-[0.7rem] text-cocoa/60">

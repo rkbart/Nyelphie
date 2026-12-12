@@ -30,7 +30,7 @@ export default async function ShopPage({
           </p>
           <div className="mt-4 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <h1 className="display-lg max-w-2xl">
-              The whole <span className="text-coral">pantry.</span>
+              The whole pantry.
             </h1>
             <p className="max-w-sm text-sm leading-relaxed text-cocoa md:text-right">
               Order by 2pm for same-day delivery, or pick up free at Maginhawa. Out of

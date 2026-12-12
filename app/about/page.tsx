@@ -25,7 +25,7 @@ export default function AboutPage() {
             <h1 className="display-xl mt-4">
               One folding table,
               <br />
-              <span className="text-coral">forty good products.</span>
+              forty good products.
             </h1>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-cocoa lg:pb-3">
@@ -96,7 +96,7 @@ export default function AboutPage() {
               &ldquo;If I would not feed it to Nyelphie, it stays in the warehouse. That
               is the whole quality-control department.&rdquo;
             </p>
-            <footer className="mt-3 text-[0.7rem] uppercase tracking-[0.14em] text-cocoa/60">
+            <footer className="mt-3 text-[0.7rem] text-cocoa/60">
               Nikki Velasco · Founder
             </footer>
           </blockquote>
@@ -124,15 +124,13 @@ export default function AboutPage() {
         <div className="container-x relative z-[2]">
           <SectionHeading
             tone="light"
-            index="01"
             label="What we stand for"
-            title={<>Three rules we do not <span className="text-sun">bend.</span></>}
+            title={<>Three rules we do not bend.</>}
           />
           <div className="mt-12 grid gap-8 md:grid-cols-3">
-            {values.map((value, index) => (
+            {values.map((value) => (
               <div key={value.title} className="border-t border-cream/20 pt-6">
-                <span className="font-display text-2xl text-sun">0{index + 1}</span>
-                <h3 className="mt-4 font-display text-2xl leading-snug">{value.title}</h3>
+                <h3 className="font-display text-2xl leading-snug">{value.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-cream/65">{value.copy}</p>
               </div>
             ))}
@@ -142,16 +140,15 @@ export default function AboutPage() {
 
       <section className="container-x py-20 md:py-24">
         <SectionHeading
-          index="02"
           label="How we got here"
-          title={<>Market stall to <span className="text-coral">blue awning.</span></>}
+          title={<>Market stall to blue awning.</>}
         />
         <ol className="mt-12 space-y-10 border-l border-line pl-6 md:pl-10">
           {timeline.map((entry, index) => (
             <Reveal key={entry.year} delay={index * 70}>
               <li className="relative">
                 <span className="absolute -left-[1.9rem] top-2 h-2.5 w-2.5 rounded-full bg-coral md:-left-[3.15rem]" />
-                <p className="font-display text-sm uppercase tracking-[0.2em] text-leaf">{entry.year}</p>
+                <p className="font-display text-sm text-leaf">{entry.year}</p>
                 <h3 className="mt-2 font-display text-2xl">{entry.title}</h3>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed text-cocoa/85">{entry.copy}</p>
               </li>
@@ -163,9 +160,8 @@ export default function AboutPage() {
       <section className="border-y border-line bg-paper py-20 md:py-24">
         <div className="container-x">
           <SectionHeading
-            index="03"
             label="The humans"
-            title={<>Who is behind the <span className="text-coral">counter.</span></>}
+            title={<>Who is behind the counter.</>}
             copy="Four people, one van, and a combined inability to walk past a dog without saying hello."
           />
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -176,7 +172,7 @@ export default function AboutPage() {
                     {member.initials}
                   </span>
                   <h3 className="mt-5 font-display text-xl leading-tight">{member.name}</h3>
-                  <p className="mt-1 text-[0.7rem] uppercase tracking-[0.12em] text-leaf">{member.role}</p>
+                  <p className="mt-1 text-[0.7rem] text-leaf">{member.role}</p>
                   <p className="mt-3 text-sm leading-relaxed text-cocoa/85">{member.bio}</p>
                 </article>
               </Reveal>

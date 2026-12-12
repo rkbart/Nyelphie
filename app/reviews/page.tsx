@@ -23,7 +23,7 @@ export default function ReviewsPage() {
           <p className="eyebrow text-leaf">Kind words</p>
           <div className="mt-4 grid gap-6 md:grid-cols-[1.3fr_0.7fr] md:items-end">
             <h1 className="display-lg max-w-2xl">
-              What the regulars <span className="text-coral">actually say.</span>
+              What the regulars actually say.
             </h1>
             <div className="md:justify-self-end md:text-right">
               <p className="flex items-center gap-2 md:justify-end">
@@ -56,9 +56,8 @@ export default function ReviewsPage() {
       <section className="border-y border-line bg-paper py-16 md:py-20">
         <div className="container-x">
           <SectionHeading
-            index="01"
             label="Leave a review"
-            title={<>Had a good <span className="text-coral">visit?</span></>}
+            title={<>Had a good visit?</>}
             copy="This demo has no review submission — production would wire this to a moderated form so nothing goes live unchecked."
             action={
               <Link href="/contact" className="btn btn-primary">

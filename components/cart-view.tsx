@@ -131,7 +131,7 @@ export function CartView() {
           </div>
 
           <div className="mt-4 flex items-baseline justify-between">
-            <span className="text-sm font-semibold uppercase tracking-[0.06em]">Estimated total</span>
+            <span className="text-sm font-semibold">Estimated total</span>
             <span className="font-display text-3xl">
               {peso(subtotal + (remaining > 0 ? DELIVERY_FEE : 0))}
             </span>
@@ -147,7 +147,7 @@ export function CartView() {
               </p>
             </div>
           ) : (
-            <p className="mt-4 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-leaf">
+            <p className="mt-4 text-[0.7rem] font-semibold text-leaf">
               You&rsquo;ve unlocked free delivery
             </p>
           )}

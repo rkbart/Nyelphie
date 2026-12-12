@@ -25,7 +25,7 @@ export default function ContactPage() {
           </p>
           <div className="mt-4 grid gap-6 md:grid-cols-[1.4fr_0.6fr] md:items-end">
             <h1 className="display-lg max-w-2xl">
-              Questions, grooms, or a very <span className="text-coral">picky</span> eater.
+              Questions, grooms, or a very picky eater.
             </h1>
             <p className="max-w-sm text-sm leading-relaxed text-cocoa md:justify-self-end md:text-right">
               The form reaches the counter and gets a reply the same day. For same-day

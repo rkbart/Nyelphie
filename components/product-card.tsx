@@ -43,7 +43,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
         </Link>
 
         {product.tags.length > 0 && (
-          <span className="absolute left-3 top-3 rounded-full bg-pine/90 px-3 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-cream backdrop-blur">
+          <span className="absolute left-3 top-3 rounded-full bg-pine/90 px-3 py-1 text-[0.6rem] font-semibold text-cream backdrop-blur">
             {product.tags[0]}
           </span>
         )}
@@ -82,7 +82,7 @@ export function ProductCard({ product, priority = false }: { product: Product; p
             {peso(product.price)}
             <span className="ml-1 text-[0.7rem] font-normal text-cocoa/60">/ {product.unit}</span>
           </p>
-          <span className="text-[0.65rem] uppercase tracking-[0.12em] text-cocoa/50">
+          <span className="text-[0.65rem] text-cocoa/50">
             {added ? "Added" : "Quick add"}
           </span>
         </div>

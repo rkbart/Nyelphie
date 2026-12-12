@@ -123,7 +123,7 @@ export default function OrderPage() {
                       <div>
                         <p className={`text-sm font-semibold ${current ? "text-coral" : ""}`}>
                           {step.label}
-                          {current && <span className="ml-2 text-[0.6rem] uppercase tracking-[0.14em] text-coral">Current</span>}
+                          {current && <span className="ml-2 text-[0.6rem] text-coral">Current</span>}
                         </p>
                         <p className="mt-0.5 text-[0.78rem] leading-relaxed text-cocoa/70">
                           {step.key === "ready"
@@ -174,7 +174,7 @@ export default function OrderPage() {
                 <span>{order.deliveryFee === 0 ? "Free" : peso(order.deliveryFee)}</span>
               </div>
               <div className="flex items-baseline justify-between border-t border-line pt-3">
-                <span className="text-[0.75rem] font-semibold uppercase tracking-[0.06em]">Total</span>
+                <span className="text-[0.75rem] font-semibold">Total</span>
                 <span className="font-display text-2xl">{peso(order.total)}</span>
               </div>
               <p className="pt-1 text-[0.68rem] text-cocoa/55">

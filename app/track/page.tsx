@@ -21,7 +21,7 @@ export default function TrackPage() {
             Pickup &amp; delivery
           </p>
           <h1 className="display-lg mt-4 max-w-2xl">
-            Where&rsquo;s my <span className="text-coral">bag?</span>
+            Where&rsquo;s my bag?
           </h1>
           <p className="mt-4 max-w-lg text-sm leading-relaxed text-cocoa">
             Enter the reference from your confirmation and the email you used at checkout.

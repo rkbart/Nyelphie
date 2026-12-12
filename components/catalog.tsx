@@ -86,7 +86,7 @@ export function Catalog({
             />
           </div>
           <div className="flex items-center gap-2">
-            <label htmlFor="catalog-sort" className="flex items-center gap-1.5 text-[0.7rem] uppercase tracking-[0.1em] text-cocoa/70">
+            <label htmlFor="catalog-sort" className="flex items-center gap-1.5 text-[0.7rem] text-cocoa/70">
               <Sliders size={14} /> Sort
             </label>
             <select
@@ -118,7 +118,7 @@ export function Catalog({
               setQuery("");
               setSort("featured");
             }}
-            className="text-[0.72rem] font-semibold uppercase tracking-[0.1em] text-leaf hover:text-pine"
+            className="text-[0.72rem] font-semibold text-leaf hover:text-pine"
           >
             Clear filters
           </button>

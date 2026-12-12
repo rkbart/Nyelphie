@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { business } from "@/lib/content";
-import { ArrowUpRight, Facebook, Instagram, Mail, Phone, Pin, TikTok } from "@/components/icons";
+import { Facebook, Instagram, Mail, Phone, Pin, TikTok } from "@/components/icons";
 import { LogoMark } from "@/components/logo";
 
 export function SiteFooter() {
@@ -13,7 +13,7 @@ export function SiteFooter() {
               <LogoMark className="h-11 w-11 text-sun" />
               <p className="font-display text-3xl leading-none">
                 Nyelphie
-                <span className="mt-1 block text-[0.55rem] uppercase tracking-[0.32em] text-cream/50">
+                <span className="mt-1 block text-[0.55rem] text-cream/50">
                   Pet Supplies
                 </span>
               </p>
@@ -83,7 +83,7 @@ export function SiteFooter() {
                 {business.hours.map((row) => (
                   <li key={row.day} className="flex flex-col">
                     <span className="text-cream/85">{row.day}</span>
-                    <span className="text-[0.72rem] text-cream/50">
+                    <span className="text-xs text-cream/60">
                       {row.open ? `${row.open} – ${row.close}` : "Closed"}
                     </span>
                   </li>
@@ -97,17 +97,11 @@ export function SiteFooter() {
                   <Mail size={14} /> {business.email}
                 </a>
               </div>
-              <Link
-                href="/admin"
-                className="mt-6 inline-flex items-center gap-1 py-1 text-[0.65rem] uppercase tracking-[0.16em] text-cream/35 hover:text-cream/70"
-              >
-                Back office <ArrowUpRight size={12} />
-              </Link>
             </div>
           </div>
         </div>
 
-        <div className="flex flex-col gap-5 pt-8 text-[0.7rem] text-cream/45 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-5 pt-8 text-xs text-cream/65 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} Nyelphie Pet Supplies. Made in Quezon City.</p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/privacy" className="inline-block py-1 hover:text-cream">Privacy</Link>
@@ -115,7 +109,7 @@ export function SiteFooter() {
             <Link href="/credits" className="inline-block py-1 hover:text-cream">Image credits</Link>
           </div>
         </div>
-        <p className="mt-4 max-w-4xl border-t border-cream/10 pt-4 text-[0.65rem] leading-relaxed text-cream/35">
+        <p className="mt-4 max-w-4xl border-t border-cream/10 pt-4 text-xs leading-relaxed text-cream/60">
           Demo site for a fictional shop: products, prices, reviews, contact details and
           addresses are illustrative, no orders are fulfilled and no payments are taken.
           Product illustrations are original artwork; pet photography is licensed stock.
