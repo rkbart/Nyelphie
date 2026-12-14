@@ -44,9 +44,14 @@ export default async function AdminLoginPage() {
           <p className="eyebrow mt-8 text-leaf lg:mt-0">Staff only</p>
           <h1 className="display-md mt-3">Back office</h1>
           <p className="mt-3 text-sm leading-relaxed text-cocoa/70">
-            Sign in to manage products, orders and messages. The demo password is{" "}
-            <code className="rounded bg-sand px-1.5 py-0.5 text-[0.8em]">nyelphie-demo</code>{" "}
-            unless you set <code className="rounded bg-sand px-1.5 py-0.5 text-[0.8em]">ADMIN_PASSWORD</code>.
+            Sign in to manage products, orders and messages.
+            {/* Mirrors the fallback in lib/auth.ts: the demo password only works when ADMIN_PASSWORD is unset. */}
+            {!process.env.ADMIN_PASSWORD && process.env.NODE_ENV !== "production" && (
+              <>
+                {" "}The demo password is{" "}
+                <code className="rounded bg-sand px-1.5 py-0.5 text-[0.8em]">nyelphie-demo</code>.
+              </>
+            )}
           </p>
           <AdminLoginForm />
           <a href="/" className="mt-6 inline-block text-[0.72rem] text-cocoa/60 underline-offset-2 hover:underline">
